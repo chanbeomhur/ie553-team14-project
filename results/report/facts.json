@@ -1,0 +1,1390 @@
+{
+  "datasets": [
+    {
+      "dataset": "colon-cancer",
+      "n": 62,
+      "p": 2000,
+      "nonzeros": 124000,
+      "density_percent": 100.0
+    },
+    {
+      "dataset": "leukemia",
+      "n": 38,
+      "p": 7129,
+      "nonzeros": 270902,
+      "density_percent": 100.0
+    },
+    {
+      "dataset": "duke",
+      "n": 44,
+      "p": 7129,
+      "nonzeros": 313676,
+      "density_percent": 100.0
+    },
+    {
+      "dataset": "rcv1_train.binary",
+      "n": 20242,
+      "p": 47236,
+      "nonzeros": 1498952,
+      "density_percent": 0.15676936220516574
+    }
+  ],
+  "design": {
+    "losses": [
+      "logit",
+      "probit"
+    ],
+    "penalties": [
+      "1e-4",
+      "1e-6"
+    ],
+    "targets": [
+      "1e-3",
+      "1e-4",
+      "1e-5",
+      "1e-6",
+      "1e-7",
+      "1e-8"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3
+    ],
+    "cpu_cutoff_s": 3600.0,
+    "workers": 32,
+    "thread_settings": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "pgm_reruns": 33
+  },
+  "paired_cpu_time_ratios": [
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-3",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 5.423893244146529,
+      "numerator_faster": 1,
+      "denominator_faster": 5,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-4",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 6.744940640480237,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-5",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 82.45841873346585,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-6",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 133.88445056583546,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-7",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 183.17724894802413,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-8",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 228.01658869850462,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-3",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 1.1026690339266114,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-4",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 2.553119412841056,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-5",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 4.86818143248803,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-6",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 5.407635926239317,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-7",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 7.839678912730662,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-8",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 16.317901318958974,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-3",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 4.686618340573107,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-4",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 7.241766162192771,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-5",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 93.5149957850805,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-6",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 106.60290815059645,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-7",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 142.93577662950298,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-8",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 202.53479689880007,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-3",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 1.770867100474174,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-4",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 3.1647091074486453,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-5",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 7.453084872108393,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-6",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 4.673497285734635,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-7",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 10.182123383752426,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "fista",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-8",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 18.592646384817215,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-3",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 2.5036738943215537,
+      "numerator_faster": 1,
+      "denominator_faster": 5,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-4",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 11.495411702765555,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-5",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 24.274340059896595,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-6",
+      "common_conditions": 5,
+      "mean_cpu_time_ratio": 57.650988288329394,
+      "numerator_faster": 0,
+      "denominator_faster": 5,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-7",
+      "common_conditions": 3,
+      "mean_cpu_time_ratio": 34.59675678668855,
+      "numerator_faster": 0,
+      "denominator_faster": 3,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-8",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 15.650193303708845,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-3",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 1.1444225639611998,
+      "numerator_faster": 1,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-4",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 3.8453806167189377,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-5",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 6.191690467104829,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-6",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 17.567957909346195,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-7",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 1.2352140405612106,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-8",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 0.5834502112547866,
+      "numerator_faster": 1,
+      "denominator_faster": 0,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-3",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 2.825219140300579,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-4",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 11.839860264846148,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-5",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 28.30761937178109,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-6",
+      "common_conditions": 5,
+      "mean_cpu_time_ratio": 55.79384595137673,
+      "numerator_faster": 0,
+      "denominator_faster": 5,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-7",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 40.56195180388352,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-8",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 19.097666274791077,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-3",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 1.3889377993515764,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-4",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 3.470086406111497,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-5",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 5.392550244410445,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-6",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 2.2798842553418797,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-7",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 1.2329688633160873,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "pgm",
+      "denominator": "fista",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-8",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 0.6633367058060211,
+      "numerator_faster": 1,
+      "denominator_faster": 0,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-3",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 1.744411279222523,
+      "numerator_faster": 3,
+      "denominator_faster": 3,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-4",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 5.285065969221925,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-5",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 6.406447983612834,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-6",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 4.137839806843986,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-7",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 3.780745574834125,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-8",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 2.4098780137013005,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-3",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 3.151322447435989,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-4",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 4.001985104808719,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-5",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 4.902976534033513,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-6",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 2.8922687078908664,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-7",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 3.144031688995425,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-8",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 2.0497514891196493,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-3",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 2.190353096194463,
+      "numerator_faster": 1,
+      "denominator_faster": 5,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-4",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 5.674280979432116,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-5",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 10.309099428511923,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-6",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 7.072607313482728,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-7",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 5.085557029372096,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-8",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 3.0067682082819522,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-3",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 3.0824596155048356,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-4",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 4.2080539615180745,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-5",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 5.09764339518848,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-6",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 2.738644887435008,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-7",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 2.380445101449978,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho0.5",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-8",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 1.5930693606704722,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-3",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 26.83380642046522,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-4",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 42.40858894644729,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-5",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 38.230721712102,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-6",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 25.775385616617214,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-7",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 21.29312364223304,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "dense",
+      "tau": "1e-8",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 7.586346181103533,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-3",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 23.909013411459778,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-4",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 32.49773748587717,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-5",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 16.591059938978674,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-6",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 15.369995005750738,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-7",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 4.104352815346256,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "tau": "1e-8",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 3.414338596498767,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-3",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 30.999211277593226,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-4",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 58.36394905003309,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-5",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 70.70638692396506,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-6",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 44.51557163970846,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-7",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 25.518670910796477,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "dense",
+      "tau": "1e-8",
+      "common_conditions": 6,
+      "mean_cpu_time_ratio": 12.329170890399075,
+      "numerator_faster": 0,
+      "denominator_faster": 6,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-3",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 32.97154473120852,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-4",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 38.50946612562604,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-5",
+      "common_conditions": 2,
+      "mean_cpu_time_ratio": 25.470703845683587,
+      "numerator_faster": 0,
+      "denominator_faster": 2,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-6",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 3.846726385732536,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-7",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 3.814181566446446,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    },
+    {
+      "numerator": "algorithm1-rho1",
+      "denominator": "algorithm1-rho0.1",
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "tau": "1e-8",
+      "common_conditions": 1,
+      "mean_cpu_time_ratio": 2.7340106868655707,
+      "numerator_faster": 0,
+      "denominator_faster": 1,
+      "ties": 0
+    }
+  ],
+  "rcv1_first_order_at_smallest_tolerance": [
+    {
+      "loss": "logit",
+      "lambda": "1e-4",
+      "tau": "1e-8",
+      "method": "pgm",
+      "mean_cpu_time_s": 104.37967261133329,
+      "hits": 3,
+      "statuses": {
+        "converged": 3
+      }
+    },
+    {
+      "loss": "logit",
+      "lambda": "1e-4",
+      "tau": "1e-8",
+      "method": "fista",
+      "mean_cpu_time_s": 178.900736683,
+      "hits": 3,
+      "statuses": {
+        "converged": 3
+      }
+    },
+    {
+      "loss": "logit",
+      "lambda": "1e-6",
+      "tau": "1e-8",
+      "method": "pgm",
+      "mean_cpu_time_s": null,
+      "hits": 0,
+      "statuses": {
+        "time_limit": 3
+      }
+    },
+    {
+      "loss": "logit",
+      "lambda": "1e-6",
+      "tau": "1e-8",
+      "method": "fista",
+      "mean_cpu_time_s": 790.5440852256668,
+      "hits": 3,
+      "statuses": {
+        "converged": 3
+      }
+    },
+    {
+      "loss": "probit",
+      "lambda": "1e-4",
+      "tau": "1e-8",
+      "method": "pgm",
+      "mean_cpu_time_s": 115.45060391766664,
+      "hits": 3,
+      "statuses": {
+        "converged": 3
+      }
+    },
+    {
+      "loss": "probit",
+      "lambda": "1e-4",
+      "tau": "1e-8",
+      "method": "fista",
+      "mean_cpu_time_s": 174.04525169066665,
+      "hits": 3,
+      "statuses": {
+        "converged": 3
+      }
+    },
+    {
+      "loss": "probit",
+      "lambda": "1e-6",
+      "tau": "1e-8",
+      "method": "pgm",
+      "mean_cpu_time_s": null,
+      "hits": 0,
+      "statuses": {
+        "time_limit": 3
+      }
+    },
+    {
+      "loss": "probit",
+      "lambda": "1e-6",
+      "tau": "1e-8",
+      "method": "fista",
+      "mean_cpu_time_s": 1408.6330535796667,
+      "hits": 3,
+      "statuses": {
+        "converged": 3
+      }
+    }
+  ],
+  "fastest_second_order_configurations": [
+    {
+      "loss": "logit",
+      "dataset_group": "dense",
+      "conditions": 36,
+      "pnopt": 7,
+      "irpn-rho0": 4,
+      "irpn-rho0.5": 1,
+      "algorithm1-rho0.1": 22,
+      "algorithm1-rho0.5": 2,
+      "algorithm1-rho1": 0
+    },
+    {
+      "loss": "logit",
+      "dataset_group": "sparse",
+      "conditions": 12,
+      "pnopt": 2,
+      "irpn-rho0": 6,
+      "irpn-rho0.5": 0,
+      "algorithm1-rho0.1": 4,
+      "algorithm1-rho0.5": 0,
+      "algorithm1-rho1": 0
+    },
+    {
+      "loss": "probit",
+      "dataset_group": "dense",
+      "conditions": 36,
+      "pnopt": 5,
+      "irpn-rho0": 6,
+      "irpn-rho0.5": 0,
+      "algorithm1-rho0.1": 24,
+      "algorithm1-rho0.5": 1,
+      "algorithm1-rho1": 0
+    },
+    {
+      "loss": "probit",
+      "dataset_group": "sparse",
+      "conditions": 12,
+      "pnopt": 3,
+      "irpn-rho0": 3,
+      "irpn-rho0.5": 0,
+      "algorithm1-rho0.1": 6,
+      "algorithm1-rho0.5": 0,
+      "algorithm1-rho1": 0
+    }
+  ],
+  "target_status_counts": {
+    "converged": 2218,
+    "time_limit": 68,
+    "inner_limit": 18
+  },
+  "target_status_counts_by_method": {
+    "pgm": {
+      "converged": 220,
+      "time_limit": 68
+    },
+    "fista": {
+      "converged": 288
+    },
+    "pnopt": {
+      "converged": 288
+    },
+    "irpn-rho0": {
+      "converged": 288
+    },
+    "irpn-rho0.5": {
+      "converged": 288
+    },
+    "algorithm1-rho0.1": {
+      "converged": 288
+    },
+    "algorithm1-rho0.5": {
+      "converged": 285,
+      "inner_limit": 3
+    },
+    "algorithm1-rho1": {
+      "converged": 273,
+      "inner_limit": 15
+    }
+  },
+  "conditions": 768,
+  "complete_conditions": 739,
+  "median_cv": 0.12846030575148704
+}

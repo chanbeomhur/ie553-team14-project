@@ -1,0 +1,13 @@
+loss	dataset	lambda	tau	pgm	fista	pnopt	irpn-rho0	irpn-rho0.5	algorithm1-rho0.1	algorithm1-rho0.5	algorithm1-rho1
+logit	colon-cancer	1e-6	1e-3	0.1986	0.0433	0.0266	0.0260	0.0327	0.0234	0.0229	1.2908
+logit	colon-cancer	1e-6	1e-4	1.6848	0.1121	0.0340	0.0467	0.2505	0.0290	0.2259	2.9470
+logit	colon-cancer	1e-6	1e-5	49.6637	7.1262	0.0925	0.0745	0.7590	0.0664	0.6616	5.3147
+logit	colon-cancer	1e-6	1e-6	1653.6510	20.4807	0.2187	0.8932	1.1174	0.1157	0.9505	4.7513
+logit	colon-cancer	1e-6	1e-7	hits=0/3 time_limit	34.8742	0.3743	4.6667	1.3697	0.1757	1.0800	7.9268
+logit	colon-cancer	1e-6	1e-8	hits=0/3 time_limit	110.2149	0.5262	18.3678	2.3831	0.5432	2.0009	5.6746
+logit	rcv1_train.binary	1e-6	1e-3	0.9152	0.6634	0.6295	0.6461	3.1038	0.5742	2.4619	23.3029
+logit	rcv1_train.binary	1e-6	1e-4	18.4810	3.3809	1.1957	1.1256	9.6444	1.2850	8.2905	74.9948
+logit	rcv1_train.binary	1e-6	1e-5	343.4817	38.7410	4.7377	4.3774	49.5065	5.8548	49.6791	170.4722
+logit	rcv1_train.binary	1e-6	1e-6	2838.7374	86.3761	18.4177	18.9555	66.8581	14.5754	65.2641	392.3997
+logit	rcv1_train.binary	1e-6	1e-7	hits=0/3 time_limit	246.2473	30.0875	62.1637	131.0371	38.9237	178.6662	hits=0/3 inner_limit
+logit	rcv1_train.binary	1e-6	1e-8	hits=0/3 time_limit	790.5441	52.5731	114.2752	130.3747	61.0303	170.0245	hits=0/3 inner_limit
