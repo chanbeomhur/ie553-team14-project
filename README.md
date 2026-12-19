@@ -19,7 +19,7 @@ https://doi.org/10.1007/s10107-022-01797-5
 |---|---|
 | `optimization/` | Objective functions, proximal methods, and quadratic subproblem solvers |
 | `run_cpu_time_comparison.py` | Numerical experiments under a common CPU time limit |
-| `report_tables.py` | Numerical reconstruction of Figure 1, Table I, and the report text |
+| `report_tables.py` | Reconstruction of the numerical data for Figure 1, Tables I–IV, and the Results summaries |
 | `benchmark_data.py` | Dataset loading and validation |
 | `benchmark_metrics.py` | First-order configurations and CPU time measurement of residual tolerance attainment |
 | `paper_tables.py` | Dataset specifications and second-order configurations |
@@ -83,10 +83,10 @@ The script produces the following five files.
 
 | File | Contents |
 |---|---|
-| `conditions.tsv` | Mean CPU times and termination statuses for every experimental condition |
+| `conditions.tsv` | Mean CPU times and termination statuses for every experimental condition in Tables I–IV |
 | `condition_statistics.tsv` | Full-precision condition means, coefficients of variation, and repetition counts |
 | `figure1.tsv` | Numerical results for Figure 1 |
-| `table1.tsv` | Numerical results for Table I |
+| `table1.tsv` | Selected RCV1 timings retained from the earlier report layout |
 | `facts.json` | Experimental design, CPU time ratios, fastest-configuration counts, termination counts, and coefficients of variation |
 
 The script also prints, without writing them to the files above, the
@@ -107,7 +107,10 @@ All numerical entries below are reconstructed by `report_tables.py`.
 | Experimental design: losses, regularization parameters, residual tolerances, repetitions, CPU time limit, and worker count | `facts.json`: `design` |
 | Figure 1(a): colon-cancer | `figure1.tsv`, rows for `colon-cancer` |
 | Figure 1(b): RCV1 | `figure1.tsv`, rows for `rcv1_train.binary` |
-| Table I | `table1.tsv` |
+| Table I: colon-cancer | `conditions.tsv`, rows for `colon-cancer` |
+| Table II: leukemia | `conditions.tsv`, rows for `leukemia` |
+| Table III: Duke breast-cancer | `conditions.tsv`, rows for `duke` |
+| Table IV: RCV1 | `conditions.tsv`, rows for `rcv1_train.binary` |
 | FISTA compared with Algorithm 1 | `facts.json`: `paired_cpu_time_ratios` |
 | PGM compared with FISTA | `facts.json`: `paired_cpu_time_ratios` |
 | First-order results on RCV1 at the smallest residual tolerance | `facts.json`: `rcv1_first_order_at_smallest_tolerance` |
@@ -117,6 +120,13 @@ All numerical entries below are reconstructed by `report_tables.py`.
 | Comparisons between Algorithm 1 configurations | `facts.json`: `paired_cpu_time_ratios` |
 | Successful repetitions and iteration-limit or CPU time-limit observations | `facts.json`: `target_status_counts` and `target_status_counts_by_method` |
 | Discussion: median coefficient of variation | `facts.json`: `median_cv` |
+
+Tables I–IV use all rows for the corresponding dataset, covering both loss
+functions, both regularization parameters, and all six residual tolerances.
+The bold entry in each row is the smallest full-precision mean CPU time among
+configurations with three successful repetitions, as recorded in
+`condition_statistics.tsv`. The file `table1.tsv` retains the earlier RCV1
+subset at `lambda = 1e-6` and `tau` equal to `1e-6` or `1e-8`.
 
 The serialized field names in `facts.json` retain the names
 used in the saved report results.
